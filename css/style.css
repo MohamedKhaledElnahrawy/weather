@@ -1,0 +1,131 @@
+/* Global Style */
+:root {
+  --main-color: #1e202b;
+  --second-color: #009ad8;
+  --third-color: #323544;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--main-color);
+}
+.main-color {
+  background-color: var(--main-color);
+}
+.main2-color {
+  background-color: #2d303d !important;
+}
+.main3-color {
+  background-color: var(--third-color) !important;
+}
+
+a {
+  text-decoration: none;
+  color: white !important;
+}
+/* nav */
+.grey-color {
+  color: #bfc1c8;
+}
+nav .small-text {
+  color: #bfc1c8;
+  font-size: 10px;
+}
+nav .cont img {
+  width: 70px;
+}
+ul li .nav-link {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.first-item {
+  border: 2px solid #009ad8;
+}
+.first-item a {
+  color: #009ad8 !important;
+}
+.item {
+  transition: all 0.2s;
+}
+.item:hover {
+  border: 2px solid #009ad8;
+}
+.item:hover a {
+  color: #009ad8 !important;
+}
+
+/* herooo */
+.hero {
+  height: 350px;
+  background-image: url("../images/banner.png");
+  background-size: cover;
+  background-position: left;
+}
+
+.find-btn {
+  position: absolute;
+  right: 10px;
+  top: 8%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  z-index: 10 !important;
+  background-color: #009ad8;
+}
+
+.find-btn:hover{
+  background-color:#009ad8 ;
+}
+.my-input::placeholder {
+  color: gray;
+  padding-left: 10px;
+}
+.my-input:focus {
+  background-color: var(--main-color);
+  box-shadow: none;
+}
+.date,
+.date2 {
+  background-color: #2d303d;
+}
+.inform,
+footer {
+  background-color: var(--third-color);
+}
+.inform .image {
+  width: 50px;
+}
+.inform .icon {
+  width: 50px;
+}
+.inform .main-head {
+  font-size: 100px;
+}
+.hero .content .information {
+  background-color: #262936;
+  height: 410px;
+}
+.hero .content .inform2 {
+  background-color: #323544;
+}
+.hero .content .information .image {
+  width: 50px;
+}
+/* footer*/
+footer {
+  margin-top: 280px;
+}
+footer .icons .icon a {
+  color: var(--second-color) !important;
+  transition: all 0.5s;
+}
+footer .icons .icon {
+  transition: all 0.5s;
+}
+footer .icons .icon:hover {
+  background-color: var(--second-color) !important;
+}
+footer .icons .icon:hover a {
+  color: white !important;
+}
+.footer-text {
+  font-size: 14px;
+}
